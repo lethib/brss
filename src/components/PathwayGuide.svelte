@@ -95,7 +95,7 @@
 </script>
 
 <h1 class="mb-4 max-w-[30ch] text-3xl md:text-4xl">
-  Avant de prendre rendez-vous : faut-il passer par son médecin traitant ?
+  Zapper son médecin traitant ? Ça peut coûter cher.
 </h1>
 <p class="mb-5 max-w-[70ch]">
   Être dans le <b>parcours de soins</b>, c'est consulter d'abord votre médecin traitant, qui vous

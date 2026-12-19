@@ -10,30 +10,31 @@ export const PAGES = {
   simulator: {
     path: 'simulateur',
     label: 'Simulateur',
-    question: 'Combien vais-je être remboursé ?',
+    question: 'Combien je vais vraiment être remboursé ?',
     summary:
-      'Répondez à quelques questions sur votre rendez-vous : le simulateur calcule ce que la Sécu vous rembourse et ce qui reste à payer.',
+      'Quelques questions sur ton rendez-vous, et le simulateur te dit ce que la Sécu rembourse vraiment et ce qui reste pour toi.',
   },
   rates: {
     path: 'tarifs',
     label: 'Tarifs',
-    question: 'Combien rembourse la Sécu pour un soin précis ?',
-    summary: 'Le remboursement de chaque soin, son tarif de base et la source officielle.',
+    question: '« Remboursé à 70 % »… mais 70 % de quoi ?',
+    summary:
+      "Pour chaque soin : le tarif sur lequel la Sécu calcule, ce qu'elle rembourse vraiment, et la source officielle.",
   },
   pathway: {
     path: 'parcours-de-soins',
     label: 'Parcours de soins',
     shortLabel: 'Parcours',
-    question: 'Dois-je passer par mon médecin traitant ?',
+    question: 'Pourquoi zapper son médecin traitant coûte cher ?',
     summary:
-      'Qui consulter directement, qui sur ordonnance, et ce que coûte un rendez-vous hors parcours.',
+      'Qui tu peux voir directement, qui sur ordonnance, et combien tu perds hors parcours de soins.',
   },
   outOfPocket: {
     path: 'reste-a-charge',
     label: 'Reste à charge',
-    question: 'Que reste-t-il toujours à payer ?',
+    question: "Pourquoi tu n'es jamais remboursé à 100 % ?",
     summary:
-      'Participation forfaitaire, franchises et plafonds annuels, et les situations remboursées à 100 %.',
+      'Participation forfaitaire, franchises, plafonds annuels : ce que la Sécu garde toujours. Et les cas où tout est remboursé.',
   },
 } as const satisfies Record<string, Page>;
 

@@ -12,7 +12,7 @@
       class="flex min-h-10 items-center font-display text-lg font-medium md:min-h-11"
       aria-current={isCurrentPage(pathname, '') ? 'page' : undefined}
     >
-      Bases de remboursement Sécu
+      Piger la Sécu
     </a>
     <ul class="-ml-2 flex flex-wrap gap-1 sm:-ml-3 md:ml-auto">
       {#each NAV_PAGES as page (page.path)}

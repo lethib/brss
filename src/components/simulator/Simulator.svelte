@@ -107,7 +107,7 @@
 </script>
 
 <div {@attach trackVisibility((visible) => (isSimulatorVisible = visible))}>
-  <h1 class="mb-4 text-3xl md:text-4xl">Combien vais-je être remboursé ?</h1>
+  <h1 class="mb-4 text-3xl md:text-4xl">Combien vais-je vraiment être remboursé ?</h1>
   <p class="mb-6 max-w-[70ch]">
     Répondez à quelques questions : le simulateur indique si vous êtes dans le parcours de soins, ce
     que la Sécu vous rembourse et ce qui reste à votre charge.
