@@ -1,0 +1,57 @@
+category: medicines
+rates:
+  - id: medicines-100
+    label: Médicaments irremplaçables et coûteux
+    note: La base est le prix de vente, ou le tarif forfaitaire de responsabilité (TFR) s'il existe. Franchise de 1 € par boîte.
+    base: Prix de vente ou TFR
+    rate: 1
+    sources:
+      - ameli-rates-summary
+      - ameli-medicines
+  - id: medicines-65
+    label: Médicaments à service médical rendu majeur ou important
+    note: Vignette blanche. Préparations magistrales aussi à 65 %.
+    base: Prix de vente ou TFR
+    rate: 0.65
+    sources:
+      - ameli-rates-summary
+      - ameli-medicines
+  - id: medicines-30
+    label: Médicaments à service médical rendu modéré
+    note: 'Vignette bleue. Fourchette prévue en 2027 : 5 à 15 %.'
+    base: Prix de vente ou TFR
+    rate: 0.3
+    cut_2027: true
+    sources:
+      - ameli-rates-summary
+      - ameli-medicines
+  - id: medicines-15
+    label: Médicaments à service médical rendu faible
+    note: 'Vignette orange. Fourchette prévue en 2027 : 3 à 7 %.'
+    base: Prix de vente ou TFR
+    rate: 0.15
+    cut_2027: true
+    sources:
+      - ameli-rates-summary
+      - ameli-medicines
+  - id: medicines-brand-over-generic
+    label: Marque préférée au générique sans raison médicale
+    note: Base limitée au prix du générique le plus cher. Même règle pour les biosimilaires depuis le 01/09/2026. Pas de tiers payant.
+    base: Prix du générique
+    rate: selon le médicament
+    since: 01/09/2026
+    sources:
+      - ameli-medicines
+  - id: lab-tests
+    label: Analyses de biologie (prise de sang au labo…)
+    note: Base fixée acte par acte par la nomenclature de biologie. Participation forfaitaire de 2 €.
+    base: Selon l'analyse
+    rate: 0.6
+    sources:
+      - ameli-rates-summary
+  - id: lab-hiv-hepatitis-c-screening
+    label: Dépistage VIH et hépatite C
+    base: Selon l'analyse
+    rate: 1
+    sources:
+      - ameli-rates-summary

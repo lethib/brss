@@ -1,0 +1,64 @@
+category: surcharges
+rates:
+  - id: surcharge-night
+    label: Nuit, 20 h – minuit et 6 h – 8 h (généraliste, pédiatre)
+    code: MN
+    note: 'Ajouté au prix de la consultation, uniquement pour une vraie urgence et jamais en téléconsultation. Autres spécialistes, 20 h – 8 h : 25,15 €.'
+    base: + 35 €
+    rate: 0.7
+    reimbursed: 24.5
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: surcharge-late-night
+    label: Nuit profonde, minuit – 6 h
+    code: MM
+    note: 'Même règle : vraie urgence seulement.'
+    base: + 40 €
+    rate: 0.7
+    reimbursed: 28
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: surcharge-sunday
+    label: Dimanche et jours fériés
+    code: F
+    base: + 19,06 €
+    rate: 0.7
+    reimbursed: 13.34
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: surcharge-on-call-evening
+    label: Garde régulée au cabinet (après appel au 15 ou au 116 117), soir
+    code: CRN
+    base: + 42,50 €
+    rate: 0.7
+    reimbursed: 29.75
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: surcharge-on-call-late-night
+    label: Garde régulée au cabinet, nuit profonde (minuit – 6 h)
+    code: CRM
+    base: + 51,50 €
+    rate: 0.7
+    reimbursed: 36.05
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: surcharge-on-call-sunday
+    label: Garde régulée au cabinet, dimanche et jours fériés
+    code: CRD
+    base: + 26,50 €
+    rate: 0.7
+    reimbursed: 18.55
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates

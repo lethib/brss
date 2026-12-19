@@ -1,0 +1,82 @@
+category: gp
+rates:
+  - id: gp-consultation
+    label: Consultation, avec médecin traitant
+    code: G
+    base: 30
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 19
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: gp-out-of-pathway
+    label: Consultation hors parcours de soins
+    code: G
+    note: Sans médecin traitant déclaré, ou chez un autre généraliste que le vôtre sans raison admise (absence du médecin traitant, vacances, urgence).
+    care_pathway: true
+    base: 30
+    base_sector2: 23
+    rate: 70 % − 10,60 €
+    reimbursed: 8.4
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-care-pathway
+    to_verify: "Ce n'est pas « 30 % » : ameli calcule 70 % de la base moins 10,60 €. Le taux de 30 % ne vaut qu'en secteur 2 non OPTAM."
+  - id: gp-child-under-6
+    label: Enfant de moins de 6 ans
+    code: G + MEG
+    note: Pas de participation forfaitaire avant 18 ans.
+    base: 35
+    base_sector2: 28
+    rate: 0.7
+    reimbursed: 24.5
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+  - id: gp-child-6-16
+    label: Enfant de 6 à 16 ans
+    code: G
+    base: 30
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 21
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+  - id: gp-long-consultation-80
+    label: Consultation longue, patient de 80 ans ou plus
+    code: GL1, GL2, GL3
+    note: Sortie d'hospitalisation, réduction des médicaments, orientation médico-sociale. Une fois par an et par situation.
+    base: 60
+    rate: 0.7
+    reimbursed: 40
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: gp-teleconsultation
+    label: Téléconsultation
+    code: TCG
+    base: 25
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 15.5
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: gp-home-visit
+    label: Visite à domicile
+    code: VG + MD
+    note: La majoration de déplacement (10 €) seulement si la visite est médicalement justifiée.
+    base: 40
+    base_sector2: 23 € + MD
+    rate: 0.7
+    reimbursed: 26
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates

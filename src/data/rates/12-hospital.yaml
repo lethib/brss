@@ -1,0 +1,52 @@
+category: hospital
+rates:
+  - id: hospital-stay
+    label: Frais d'hospitalisation
+    note: 100 % à partir du 31e jour d'hospitalisation consécutif.
+    base: Tarif de l'établissement
+    rate: 0.8
+    sources:
+      - ameli-hospital
+  - id: hospital-daily-fee
+    label: Forfait journalier hospitalier
+    code: FJ
+    note: Par jour d'hospitalisation, à votre charge (17 € en psychiatrie). Souvent pris en charge par la mutuelle.
+    base: 23 € par jour
+    rate: Non remboursé
+    since: 01/03/2026
+    sources:
+      - ameli-hospital-daily-fee
+      - jo-order-2026-02-27
+  - id: hospital-heavy-procedure-fee
+    label: Forfait sur les actes lourds (120 € ou plus)
+    note: Remplace le ticket modérateur, une fois par séjour.
+    base: 32
+    rate: Non remboursé
+    since: 01/04/2026
+    sources:
+      - ameli-heavy-procedure-fee
+  - id: hospital-emergency-fee
+    label: Forfait patient urgences (passage sans hospitalisation)
+    code: FPU
+    note: Tarif réduit de 9,96 € pour les ALD et certains accidents du travail.
+    base: 23
+    rate: Non remboursé
+    since: 01/03/2026
+    sources:
+      - ameli-emergency-fee
+      - jo-order-2026-02-27
+  - id: medical-transport
+    label: Transport sanitaire (ambulance, VSL, taxi conventionné)
+    note: 'Sur prescription. Franchise de 4 € par trajet. Fourchette prévue en 2027 : 40 à 50 %.'
+    base: Tarif conventionnel
+    rate: 0.55
+    cut_2027: true
+    sources:
+      - ameli-transport
+  - id: transport-personal-vehicle
+    label: Transport en véhicule personnel
+    base: 0,30 € par km
+    rate: 0.55
+    cut_2027: true
+    sources:
+      - ameli-transport

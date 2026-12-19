@@ -1,0 +1,64 @@
+categories:
+  - id: gp
+    name: Médecin généraliste
+    note: Remboursement normal chez votre médecin traitant déclaré.
+  - id: pediatrician
+    name: Pédiatre
+    note: Avant 16 ans, pas de pénalité, même sans médecin traitant.
+  - id: specialist
+    name: Médecin spécialiste
+    note: 'Envoyé par le médecin traitant, sauf accès direct (gynécologue, ophtalmologue). Tarifs de consultation : les examens techniques (échographie, endoscopie…) sont facturés en plus.'
+  - id: psychiatry
+    name: Psychiatre et neurologue
+    note: 'Psychiatre : accès direct de 16 à 25 ans ; ensuite, envoyé par le médecin traitant. Neurologue : toujours envoyé par le médecin traitant.'
+  - id: surcharges
+    name: Nuit, dimanche, garde
+    note: S'ajoute au prix de la consultation.
+  - id: dental
+    name: Dentiste
+    note: Consultation directe, sans parcours de soins.
+  - id: optics
+    name: Optique
+    note: Sur ordonnance.
+  - id: hearing
+    name: Audition
+    note: Sur ordonnance.
+  - id: paramedical
+    name: Infirmier, kiné et autres paramédicaux
+    note: 'Sur ordonnance en général. Sage-femme : consultation directe.'
+  - id: psychologist
+    name: Psychologue
+    note: Sans ordonnance, chez un psychologue partenaire.
+  - id: medicines
+    name: Médicaments et analyses
+    note: Sur ordonnance.
+  - id: hospital
+    name: Hôpital, urgences, transport
+filters:
+  - name: Tout
+  - name: Médecins
+    categories:
+      - gp
+      - pediatrician
+      - specialist
+      - psychiatry
+      - surcharges
+  - name: Dentaire
+    categories:
+      - dental
+  - name: Optique
+    categories:
+      - optics
+  - name: Audition
+    categories:
+      - hearing
+  - name: Paramédical et psy
+    categories:
+      - paramedical
+      - psychologist
+  - name: Médicaments
+    categories:
+      - medicines
+  - name: Hôpital et transport
+    categories:
+      - hospital

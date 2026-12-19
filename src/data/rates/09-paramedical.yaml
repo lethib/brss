@@ -1,0 +1,186 @@
+category: paramedical
+rates:
+  - id: nurse-injection
+    label: 'Infirmier : injection'
+    code: AMI 1
+    note: L'acte infirmier (AMI) vaut 3,35 € depuis le 6 novembre 2026.
+    base: 3.35
+    rate: 0.6
+    reimbursed: 2.01
+    computed: true
+    since: 06/11/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: nurse-blood-test
+    label: 'Infirmier : prise de sang'
+    code: AMI 1,5
+    base: 5.03
+    rate: 0.6
+    reimbursed: 3.02
+    computed: true
+    since: 06/11/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: nurse-dressing
+    label: 'Infirmier : pansement simple'
+    code: AMI 2,02
+    base: 6.77
+    rate: 0.6
+    reimbursed: 4.06
+    computed: true
+    since: 06/11/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: nurse-travel
+    label: 'Infirmier : déplacement à domicile'
+    code: IFD
+    base: 2.75
+    rate: 0.6
+    reimbursed: 1.65
+    computed: true
+    sources:
+      - ameli-nurse-rates
+  - id: nurse-dependency-light
+    label: "Infirmier : soins d'une personne dépendante, niveau léger, par jour"
+    code: BSA
+    note: Remplace l'ancien acte AIS (supprimé le 21/06/2026). Le niveau dépend de la dépendance.
+    base: 13
+    rate: 0.6
+    reimbursed: 7.8
+    computed: true
+    since: 21/06/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: nurse-dependency-intermediate
+    label: "Infirmier : soins d'une personne dépendante, niveau intermédiaire, par jour"
+    code: BSB
+    base: 18.2
+    rate: 0.6
+    reimbursed: 10.92
+    computed: true
+    since: 21/06/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: nurse-dependency-heavy
+    label: "Infirmier : soins d'une personne dépendante, niveau lourd, par jour"
+    code: BSC
+    base: 28.7
+    rate: 0.6
+    reimbursed: 17.22
+    computed: true
+    since: 21/06/2026
+    sources:
+      - ameli-nurse-rates
+      - ameli-ngap
+  - id: physio-ankle-sprain
+    label: 'Kiné : séance pour entorse de cheville'
+    code: RIM 8,10
+    base: 17.9
+    rate: 0.6
+    reimbursed: 10.74
+    computed: true
+    since: 11/03/2026
+    sources:
+      - ameli-ngap
+      - ameli-physio-rates
+    to_verify: L'exemple de la page ameli des kinés (16,58 €) date d'avant la révision des cotations de 2026.
+  - id: physio-low-back-pain
+    label: 'Kiné : séance pour mal de dos (lombalgie commune)'
+    code: RAM 8,09
+    base: 17.88
+    rate: 0.6
+    reimbursed: 10.73
+    computed: true
+    since: 11/03/2026
+    sources:
+      - ameli-ngap
+      - ameli-physio-rates
+  - id: physio-travel
+    label: 'Kiné : déplacement à domicile'
+    code: IFD
+    base: 2.5
+    rate: 0.6
+    reimbursed: 1.5
+    computed: true
+    sources:
+      - ameli-physio-rates
+  - id: speech-therapist-assessment
+    label: 'Orthophoniste : bilan du langage oral ou écrit'
+    code: AMO 34
+    base: 88.43
+    rate: 0.6
+    reimbursed: 53.06
+    computed: true
+    since: 26/01/2024
+    sources:
+      - ameli-ngap
+      - ameli-speech-therapist-rates
+  - id: speech-therapist-session
+    label: 'Orthophoniste : séance (dyslexie, langage écrit)'
+    code: AMO 11,6
+    base: 30.16
+    rate: 0.6
+    reimbursed: 18.1
+    computed: true
+    since: 26/01/2024
+    sources:
+      - ameli-ngap
+      - ameli-speech-therapist-rates
+  - id: orthoptist-assessment
+    label: 'Orthoptiste : bilan'
+    code: AMY 15
+    base: 39
+    rate: 0.6
+    reimbursed: 23.4
+    computed: true
+    sources:
+      - ameli-ngap
+      - ameli-orthoptist-rates
+  - id: orthoptist-session
+    label: 'Orthoptiste : séance de rééducation (amblyopie)'
+    code: AMY 7
+    base: 18.2
+    rate: 0.6
+    reimbursed: 10.92
+    computed: true
+    sources:
+      - ameli-ngap
+      - ameli-orthoptist-rates
+  - id: podiatrist-diabetic-foot
+    label: 'Podologue : soins du pied diabétique (grade 2 ou 3)'
+    code: POD
+    note: 5 séances par an en grade 2, 8 en grade 3. 100 % si lié à une ALD.
+    base: 30
+    rate: 0.6
+    reimbursed: 18
+    computed: true
+    since: 07/03/2024
+    sources:
+      - ameli-podiatrist-rates
+  - id: midwife-consultation
+    label: 'Sage-femme : consultation'
+    code: C
+    note: 100 % à partir du 6e mois de grossesse. Pas de participation forfaitaire.
+    base: 23
+    rate: 0.7
+    reimbursed: 16.1
+    computed: true
+    since: 01/01/2025
+    sources:
+      - ameli-midwife-rates
+    to_verify: Une majoration de 3,50 € (MSF) s'ajoute dans certains cas, sans confirmation officielle qu'elle vaut pour toute consultation.
+  - id: midwife-prenatal-interview
+    label: 'Sage-femme : entretien prénatal précoce'
+    code: SF 15
+    base: 48
+    rate: 1
+    reimbursed: 48
+    computed: true
+    sources:
+      - ameli-ngap
+      - ameli-pregnancy

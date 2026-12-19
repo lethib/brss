@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Cut2027Notice from '../components/Cut2027Notice.svelte';
+import Glossary, { GLOSSARY_ID } from '../components/Glossary.svelte';
+import RatesTable from '../components/rates/RatesTable.svelte';
+import Section from '../components/Section.svelte';
+import { siteData } from '../lib/data/load';
+
+const { rates, sources, categories, filters, rules } = siteData;
+---
+
+<Base
+  title="Tarifs et remboursements, soin par soin"
+  description="Base de remboursement, taux et montant remboursé par la Sécurité sociale pour chaque soin courant : médecins, dentiste, optique, audition, paramédicaux, médicaments, hôpital. Source officielle sur chaque ligne."
+>
+  <main>
+    <Section class="pb-4 md:pb-6">
+      <h1 class="mb-4 text-3xl md:text-4xl">Tarifs et remboursements, soin par soin</h1>
+      <p class="max-w-[70ch]">
+        Ce que la Sécu rembourse pour chaque soin, calculé sur sa base de remboursement. Cherchez un
+        soin ou choisissez une catégorie, puis touchez son nom pour voir le code, la date et la source
+        officielle. Un mot vous échappe ? <a href={`#${GLOSSARY_ID}`} class="underline">Voir le lexique</a>.
+      </p>
+    </Section>
+
+    <RatesTable
+      client:load
+      {rates}
+      {categories}
+      {filters}
+      {sources}
+      flatContribution={rules.flat_contribution}
+    />
+
+    <Section class="pt-0 md:pt-0">
+      <Cut2027Notice {sources} />
+    </Section>
+
+    <Section class="border-t">
+      <Glossary {rules} />
+    </Section>
+  </main>
+</Base>

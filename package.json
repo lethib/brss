@@ -1,0 +1,37 @@
+{
+  "name": "brss",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bunx --bun astro dev",
+    "build": "bunx --bun astro build",
+    "preview": "bunx --bun astro preview",
+    "check": "bunx --bun astro check && bunx --bun svelte-check --fail-on-warnings",
+    "lint": "bunx --bun oxlint",
+    "format": "bun fmt src",
+    "format:check": "bun fmt --check src"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "^9.1.7",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "bits-ui": "^2.20.0",
+    "cn": "^0.5.0",
+    "shadcn-svelte": "^1.8.2",
+    "svelte": "^5.61.1",
+    "tailwind-variants": "^3.3.0",
+    "tailwindcss": "^4.3.5",
+    "tw-animate-css": "^1.5.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@internationalized/date": "^3.12.4",
+    "oxlint": "^1.98.0",
+    "svelte-check": "^4.8.1",
+    "typescript": "^6.0.3"
+  }
+}

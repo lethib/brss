@@ -1,0 +1,17 @@
+survey_date: 2026-12-18
+
+flat_contribution: 2
+flat_contribution_daily_max: 8
+
+out_of_pathway_penalty: 10.6
+out_of_pathway_rate_sector2: 0.3
+
+deductible_per_box: 1
+deductible_per_paramedical_act: 1
+deductible_paramedical_daily_max: 4
+deductible_per_transport: 4
+deductible_transport_daily_max: 8
+
+annual_cap_flat_contributions: 70
+annual_cap_deductibles: 70
+previous_annual_cap: 50

@@ -1,0 +1,153 @@
+category: specialist
+rates:
+  - id: specialist-referred
+    label: Spécialiste envoyé par le médecin traitant (cas normal)
+    code: CS + MCS
+    note: Le spécialiste devient votre « médecin correspondant ». Les 5 € de plus (MCS) rémunèrent la coordination entre les deux médecins.
+    care_pathway: true
+    base: 31.5
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 20.05
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-billing-examples
+  - id: specialist-accepted-direct
+    label: Spécialiste vu directement, dans un cas admis
+    code: CS
+    note: Sans être envoyé par le médecin traitant, mais dans un cas qui reste dans le parcours (urgence, loin de chez soi, médecin traitant absent, enfant de moins de 16 ans). Vaut pour les spécialistes sans tarif propre (dermatologue, ORL…).
+    care_pathway: true
+    base: 26.5
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 16.55
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: specialist-out-of-pathway
+    label: Spécialiste hors parcours de soins
+    code: CS
+    note: Sans être envoyé par le médecin traitant, hors accès direct et hors cas admis, ou sans médecin traitant déclaré. Même tarif, mais 5,95 € remboursés au lieu de 16,55 €.
+    care_pathway: true
+    base: 26.5
+    base_sector2: 23
+    rate: 70 % − 10,60 €
+    reimbursed: 5.95
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-care-pathway
+  - id: specialist-one-off-opinion
+    label: Avis ponctuel de consultant
+    code: APC
+    note: Un avis unique demandé par le médecin traitant. Même base dans tous les secteurs.
+    base: 60
+    rate: 0.7
+    reimbursed: 40
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: specialist-one-off-opinion-psy
+    label: 'Avis ponctuel : psychiatre, neurologue, gériatre'
+    code: APY
+    base: 67.5
+    rate: 0.7
+    reimbursed: 45.25
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: specialist-one-off-opinion-professor
+    label: 'Avis ponctuel : professeur des universités (PU-PH)'
+    code: APU
+    base: 74
+    rate: 0.7
+    reimbursed: 49.8
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: cardiologist-ecg
+    label: Cardiologue, consultation avec électrocardiogramme
+    code: CSC + MCC
+    base: 52.5
+    base_sector2: 47.73
+    rate: 0.7
+    reimbursed: 34.75
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: gynecologist-consultation
+    label: Gynécologue médical, consultation
+    code: CS
+    note: Accès direct possible, sans passer par le médecin traitant.
+    care_pathway: true
+    base: 35
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 22.5
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: gynecologist-referred
+    label: Gynécologue médical, envoyé par le médecin traitant ou en accès direct
+    code: CS + MCS
+    note: En accès direct, avec un médecin traitant déclaré.
+    care_pathway: true
+    base: 40
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 26
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: ophthalmologist-direct-access
+    label: Gynéco-obstétricien ou ophtalmologue en accès direct
+    code: CS + MCS
+    note: Avec un médecin traitant déclaré. Sans médecin traitant, 5,95 € remboursés.
+    care_pathway: true
+    base: 31.5
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 20.05
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+  - id: dermatologist-melanoma-screening
+    label: Dermatologue, dépistage du mélanome
+    code: CDE
+    base: 60
+    rate: 0.7
+    reimbursed: 40
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: specialist-teleconsultation
+    label: Téléconsultation de spécialiste
+    code: TCS
+    base: 30
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 19
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: gynecologist-teleconsultation
+    label: Téléconsultation de gynécologue médical
+    code: TCS
+    base: 32
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 20.4
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates

@@ -1,0 +1,66 @@
+category: pediatrician
+rates:
+  - id: pediatrician-0-2
+    label: Enfant de 0 à 2 ans
+    code: CEH
+    base: 40
+    base_sector2: 34.5
+    rate: 0.7
+    reimbursed: 28
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: pediatrician-2-6
+    label: Enfant de 2 à 6 ans
+    code: CEK
+    base: 35
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 24.5
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: pediatrician-6-16
+    label: Enfant de 6 à 16 ans
+    code: CEG
+    base: 31.5
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 22.05
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: pediatrician-teleconsultation-0-2
+    label: Téléconsultation, enfant de 0 à 2 ans
+    code: TCH
+    base: 38.5
+    base_sector2: 34.5
+    rate: 0.7
+    reimbursed: 26.95
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+  - id: pediatrician-teleconsultation-2-6
+    label: Téléconsultation, enfant de 2 à 6 ans
+    code: TCK
+    base: 33.5
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 23.45
+    since: 22/12/2024
+    sources:
+      - ameli-consultations
+    to_verify: ameli affiche 23,54 € ; 70 % de 33,50 € font 23,45 € (coquille probable).
+  - id: pediatrician-teleconsultation-6-plus
+    label: Téléconsultation, enfant de 6 ans et plus
+    code: TCS
+    base: 30
+    base_sector2: 23
+    rate: 0.7
+    reimbursed: 21
+    since: 22/12/2024
+    sources:
+      - ameli-consultations

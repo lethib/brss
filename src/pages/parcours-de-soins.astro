@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import PathwayExplainer from '../components/PathwayExplainer.svelte';
+import PathwayGuide from '../components/PathwayGuide.svelte';
+import Section from '../components/Section.svelte';
+import { siteData } from '../lib/data/load';
+import { gpConsultationExamples } from '../lib/simulator/examples';
+
+const { rates, sources, rules } = siteData;
+const gpExamples = gpConsultationExamples(rates, rules);
+---
+
+<Base
+  title="Parcours de soins"
+  description="Faut-il passer par son médecin traitant ? Professionnels en accès direct, sur ordonnance ou après orientation, et ce que la Sécu rembourse hors parcours de soins."
+>
+  <main>
+    <Section>
+      <PathwayGuide />
+      <PathwayExplainer
+        inPathway={gpExamples.inPathway}
+        outOfPathway={gpExamples.outOfPathway}
+        {rules}
+        {sources}
+      />
+    </Section>
+  </main>
+</Base>

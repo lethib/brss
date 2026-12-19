@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.svelte';
+import Simulator from '../components/simulator/Simulator.svelte';
+import { siteData } from '../lib/data/load';
+import { pickSimulatorRates } from '../lib/simulator';
+
+const { rates, sources, rules } = siteData;
+---
+
+<Base
+  title="Simulateur de remboursement"
+  description="Simulez ce que la Sécurité sociale vous rembourse pour une consultation ou un soin : parcours de soins, taux, participation forfaitaire et franchise."
+>
+  <main>
+    <Section>
+      <Simulator client:load rates={pickSimulatorRates(rates)} {rules} {sources} />
+    </Section>
+  </main>
+</Base>

@@ -1,0 +1,102 @@
+category: psychiatry
+rates:
+  - id: psychiatrist-over-25
+    label: Psychiatre ou neurologue, patient de plus de 25 ans
+    code: CNP
+    base: 52
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 34.4
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: psychiatrist-over-25-referred
+    label: Idem, envoyé par le médecin traitant
+    code: CNP + MCS
+    base: 57
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 37.9
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-billing-examples
+  - id: psychiatrist-under-25
+    label: Psychiatre, patient de moins de 25 ans
+    code: CNP + MP
+    base: 70
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 47
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: psychiatrist-under-25-referred
+    label: Psychiatre, moins de 25 ans, envoyé par le médecin traitant
+    code: CNP + MCS + MP
+    note: Ameli applique aussi cette base de 75 € à un patient de moins de 25 ans sans médecin traitant déclaré (remboursé 39,90 €).
+    base: 75
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 50.5
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-billing-examples
+  - id: psychiatrist-under-16
+    label: Psychiatre, enfant de moins de 16 ans
+    code: CNP + MCS + MP
+    base: 75
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 52.5
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+    to_verify: En secteur 2 non OPTAM, ameli affiche 31,64 € remboursés, alors que 70 % de 42,50 € font 29,75 €.
+  - id: psychiatrist-direct-access
+    label: Psychiatre en accès direct, patient de 16 à 25 ans
+    note: Avec un médecin traitant déclaré.
+    care_pathway: true
+    base: 80
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 54
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+    to_verify: Montant affiché par ameli sans le détail des codes qui le composent.
+  - id: psychiatrist-within-4-days
+    label: Psychiatre vu dans les 4 jours ouvrés à la demande du médecin traitant
+    code: MCY
+    base: 85
+    rate: 0.7
+    reimbursed: 57.5
+    computed: true
+    since: 01/01/2026
+    sources:
+      - ameli-doctor-rates
+  - id: psychiatrist-teleconsultation-over-25
+    label: Téléconsultation, patient de plus de 25 ans
+    code: TCS
+    base: 50.2
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 33.14
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates
+  - id: psychiatrist-teleconsultation-under-25
+    label: Téléconsultation, patient de moins de 25 ans
+    code: TCS + MP
+    base: 68.2
+    base_sector2: 42.5
+    rate: 0.7
+    reimbursed: 45.74
+    since: 01/01/2026
+    sources:
+      - ameli-consultations
+      - ameli-doctor-rates

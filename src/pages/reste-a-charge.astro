@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import FullCoverage from '../components/FullCoverage.svelte';
+import OutOfPocket from '../components/OutOfPocket.svelte';
+import Section from '../components/Section.svelte';
+import { siteData } from '../lib/data/load';
+
+const { sources, rules } = siteData;
+---
+
+<Base
+  title="Reste à charge"
+  description="Participation forfaitaire, franchises médicales et plafonds annuels : ce que la Sécurité sociale ne rembourse jamais. Et les cas pris en charge à 100 % : ALD, grossesse, C2S, AME."
+>
+  <main>
+    <Section class="pb-6 md:pb-8">
+      <h1 class="mb-4 text-3xl md:text-4xl">Ce qui reste à payer, et quand tout est remboursé</h1>
+      <p class="max-w-[70ch]">
+        Même dans le parcours de soins, certaines sommes ne sont jamais remboursées par la Sécu. À
+        l'inverse, certaines situations ouvrent droit à une prise en charge à 100 %.
+      </p>
+    </Section>
+    <OutOfPocket {rules} {sources} />
+    <FullCoverage {sources} />
+  </main>
+</Base>

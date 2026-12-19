@@ -1,0 +1,12 @@
+category: psychologist
+rates:
+  - id: psychologist-session
+    label: Psychologue, dispositif Mon soutien psy, par séance
+    note: Jusqu'à 12 séances par an (1 d'évaluation + 11 de suivi), chez un psychologue partenaire du dispositif. Sans ordonnance depuis juin 2024.
+    base: 50
+    rate: 0.6
+    reimbursed: 30
+    since: 03/12/2026
+    sources:
+      - ameli-mon-soutien-psy
+      - sante-fr-mon-soutien-psy

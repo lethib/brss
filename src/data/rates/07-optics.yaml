@@ -1,0 +1,77 @@
+category: optics
+rates:
+  - id: optics-frame-class-a
+    label: Monture classe A (100 % Santé), adulte ou enfant
+    note: Prix plafonné à 30 €.
+    base: 9
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 5.4
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-single-vision-lens-class-a
+    label: Verre simple (unifocal) classe A, par verre
+    note: Selon la correction. Prix plafonné de 32,50 € à 117,50 €.
+    base: 9,75 € à 35,25 €
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 5,85 € à 21,15 €
+    computed: true
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-progressive-lens-class-a
+    label: Verre progressif classe A, par verre
+    note: Prix plafonné de 75 € à 170 €.
+    base: 22,50 € à 51 €
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 13,50 € à 30,60 €
+    computed: true
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-frame-class-b
+    label: Monture classe B (prix libre)
+    note: 'Les lunettes hors 100 % Santé ne sont presque pas remboursées par la Sécu : tout repose sur la mutuelle.'
+    base: 0.05
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 0.03
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-lens-class-b
+    label: Verre classe B (prix libre), par verre
+    base: 0.05
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 0.03
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-contact-lenses
+    label: Lentilles de contact, forfait annuel par œil
+    note: Seulement pour certaines indications médicales.
+    base: 39.48
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 23.69
+    since: 07/07/2023
+    sources:
+      - ameli-glasses-lenses
+      - cnam-lpp
+  - id: optics-renewal
+    label: Renouvellement des lunettes
+    note: Tous les 2 ans à partir de 16 ans, tous les ans avant 16 ans. Plus tôt si la vue a changé. Casse et perte ne comptent pas.
+    base: —
+    rate: —
+    since: 13/01/2026
+    sources:
+      - ameli-glasses-lenses

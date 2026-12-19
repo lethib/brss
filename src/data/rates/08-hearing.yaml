@@ -1,0 +1,45 @@
+category: hearing
+rates:
+  - id: hearing-aid-class-1
+    label: Aide auditive classe I (100 % Santé), plus de 20 ans, par oreille
+    note: Prix plafonné à 950 €, reste à charge zéro avec une mutuelle responsable.
+    base: 400
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 240
+    since: 07/07/2023
+    sources:
+      - ameli-hearing-aids
+      - cnam-lpp
+  - id: hearing-aid-class-2
+    label: Aide auditive classe II (prix libre), plus de 20 ans, par oreille
+    base: 400
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 240
+    since: 07/07/2023
+    sources:
+      - ameli-hearing-aids
+      - cnam-lpp
+  - id: hearing-aid-under-20
+    label: Aide auditive, 20 ans ou moins, par oreille
+    note: Classe I plafonnée à 1 400 €. Renouvellement tous les 4 ans, quel que soit l'âge.
+    base: 1400
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 840
+    since: 07/07/2023
+    sources:
+      - ameli-hearing-aids
+      - cnam-lpp
+  - id: hearing-batteries
+    label: Piles, paquet de 6
+    note: 3 à 10 paquets par an.
+    base: 1.5
+    rate: 0.6
+    cut_2027: true
+    reimbursed: 0.9
+    since: 07/07/2023
+    sources:
+      - ameli-hearing-aids
+      - cnam-lpp

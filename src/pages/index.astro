@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import HomeHero from '../components/HomeHero.svelte';
+import { siteData } from '../lib/data/load';
+import { gpConsultationExamples } from '../lib/simulator/examples';
+
+const { rates, rules } = siteData;
+const gpExamples = gpConsultationExamples(rates, rules);
+---
+
+<Base description="Bases de remboursement de la Sécurité sociale (BRSS) pour les soins courants : médecins, dentiste, optique, audition, paramédicaux, médicaments, hôpital. Tarifs sourcés, simulateur de remboursement, parcours de soins et reste à charge.">
+  <HomeHero example={gpExamples.inPathway} />
+</Base>

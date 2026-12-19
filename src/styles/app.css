@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn-svelte/tailwind.css';
+@import '@fontsource-variable/inter';
+@import '@fontsource/space-grotesk/500.css';
+
+@custom-variant dark (@media (prefers-color-scheme: dark));
+
+:root {
+  color-scheme: light dark;
+
+  --ice: light-dark(#dff1f7, #0b2f3d);
+  --ink: light-dark(#06222e, #e6f4f9);
+  --paper: light-dark(#ffffff, #06222e);
+  --line: light-dark(#c9dde5, #1d4656);
+  --pink: #ff2e7e;
+  --pink-text: light-dark(#c8105a, #ff7aab);
+  --pink-soft: #ff8fb8;
+  --amber: #f2a516;
+  --amber-soft: light-dark(#fff6e0, #2e2610);
+  --sky: light-dark(#9fd3e4, #2b6d84);
+  --ocean: light-dark(#3d8fb0, #7cc4dd);
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--ice);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: var(--ice);
+  --secondary-foreground: var(--ink);
+  --muted: var(--ice);
+  --muted-foreground: light-dark(#4a6470, #9fbcc8);
+  --accent: var(--ice);
+  --accent-foreground: var(--ink);
+  --destructive: var(--pink-text);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--pink);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter Variable', sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-ice: var(--ice);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-pink: var(--pink);
+  --color-pink-text: var(--pink-text);
+  --color-pink-soft: var(--pink-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-sky: var(--sky);
+  --color-ocean: var(--ocean);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.2);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply scroll-pt-36 font-sans md:scroll-pt-20;
+  }
+
+  body {
+    @apply overflow-x-clip bg-background leading-relaxed text-foreground;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display leading-tight font-medium;
+  }
+
+  a {
+    @apply underline-offset-2;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-pink;
+  }
+}

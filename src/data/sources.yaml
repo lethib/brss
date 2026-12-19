@@ -1,0 +1,120 @@
+- id: ameli-consultations
+  title: ameli · consultations (métropole)
+  url: https://www.ameli.fr/assure/remboursements/rembourse/consultations-telemedecine/metropole
+- id: ameli-doctor-rates
+  title: ameli · tarifs des médecins
+  url: https://www.ameli.fr/medecin/exercice-liberal/facturation-remuneration/consultations-actes/tarifs/tarifs-conventionnels-medecins-generalistes-specialistes
+- id: ameli-billing-examples
+  title: ameli · exemples de facturation 2026 (PDF)
+  url: https://www.ameli.fr/sites/default/files/Documents/Facturation%20activit%C3%A9%20lib%C3%A9rale%20conventionn%C3%A9e%20-%20Exemples%20courants%20m%C3%A9tropole_Janvier%202026.pdf
+- id: ameli-care-pathway
+  title: ameli · parcours de soins
+  url: https://www.ameli.fr/assure/remboursements/etre-bien-rembourse/medecin-traitant-parcours-soins-coordonnes
+- id: ameli-dental-care
+  title: ameli · soins dentaires
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/consultations-soins-dentaires
+- id: ameli-dentist-rates
+  title: ameli · tarifs des dentistes
+  url: https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-dental-prostheses
+  title: ameli · prothèses dentaires
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/protheses-dentaires
+- id: ameli-orthodontics
+  title: ameli · orthodontie
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/remboursement-traitements-orthodontie
+- id: ameli-dental-agenesis
+  title: ameli · agénésies dentaires
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/agenesies-dentaires-multiples-enfant-adulte
+- id: ameli-glasses-lenses
+  title: ameli · lunettes et lentilles
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/lunettes-lentilles
+- id: cnam-lpp
+  title: Assurance Maladie · liste LPP
+  url: http://www.codage.ext.cnamts.fr/codif/tips//telecharge/index_tele.php?p_site=AMELI
+- id: ameli-hearing-aids
+  title: ameli · aides auditives
+  url: https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/protheses-auditives
+- id: ameli-rates-summary
+  title: ameli · tableau des taux
+  url: https://www.ameli.fr/assure/remboursements/rembourse/tableau-recapitulatif-taux-remboursement
+- id: ameli-nurse-rates
+  title: ameli · tarifs des infirmiers
+  url: https://www.ameli.fr/infirmier/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-ngap
+  title: ameli · nomenclature NGAP (PDF)
+  url: https://www.ameli.fr/sites/default/files/Documents/NGAP%2016.11.2026%20VF.pdf
+- id: ameli-physio-rates
+  title: ameli · tarifs des kinés
+  url: https://www.ameli.fr/masseur-kinesitherapeute/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-speech-therapist-rates
+  title: ameli · tarifs des orthophonistes
+  url: https://www.ameli.fr/orthophoniste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-orthoptist-rates
+  title: ameli · tarifs des orthoptistes
+  url: https://www.ameli.fr/orthoptiste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-podiatrist-rates
+  title: ameli · tarifs des podologues
+  url: https://www.ameli.fr/pedicure-podologue/exercice-professionnel/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-midwife-rates
+  title: ameli · tarifs des sages-femmes
+  url: https://www.ameli.fr/sage-femme/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs
+- id: ameli-pregnancy
+  title: ameli · grossesse
+  url: https://www.ameli.fr/assure/droits-demarches/famille/maternite-paternite-adoption/grossesse
+- id: ameli-mon-soutien-psy
+  title: ameli · Mon soutien psy
+  url: https://www.ameli.fr/assure/remboursements/rembourse/remboursement-seance-psychologue-mon-soutien-psy
+- id: ameli-medicines
+  title: ameli · médicaments
+  url: https://www.ameli.fr/assure/remboursements/rembourse/medicaments-vaccins-dispositifs-medicaux/remboursement-medicaments-tiers-payant
+- id: ameli-hospital
+  title: ameli · hospitalisation
+  url: https://www.ameli.fr/assure/remboursements/rembourse/hospitalisation-chirurgie
+- id: ameli-hospital-daily-fee
+  title: ameli · forfait hospitalier
+  url: https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier
+- id: jo-order-2026-02-27
+  title: Journal officiel, arrêté du 27/02/2026 (PDF)
+  url: https://www.fhf.fr/sites/default/files/2026-03/joe_20260228_0051_0037_1.pdf
+- id: ameli-heavy-procedure-fee
+  title: ameli · forfait 32 €
+  url: https://www.ameli.fr/assure/remboursements/reste-charge/forfait-32-euros
+- id: ameli-emergency-fee
+  title: ameli · forfait patient urgences
+  url: https://www.ameli.fr/assure/remboursements/reste-charge/forfait-patient-urgences-fpu
+- id: ameli-transport
+  title: ameli · frais de transport
+  url: https://www.ameli.fr/assure/remboursements/rembourse/frais-transport
+- id: ameli-flat-contribution
+  title: ameli · participation forfaitaire
+  url: https://www.ameli.fr/assure/remboursements/reste-charge/participation-forfaitaire-2-euros
+- id: ameli-deductible
+  title: ameli · franchise médicale
+  url: https://www.ameli.fr/assure/remboursements/reste-charge/franchise-medicale
+- id: service-public-annual-caps
+  title: service-public.gouv.fr · décret n° 2026-858
+  url: https://www.service-public.gouv.fr/particuliers/actualites/A17166
+- id: ameli-ald
+  title: ameli · ALD
+  url: https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/affection-longue-duree-ald/affection-longue-duree-maladie-chronique
+- id: pharmacists-order-ald
+  title: Ordre des pharmaciens · médicaments à SMR faible en ALD
+  url: https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/medicaments-a-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur
+- id: ameli-c2s
+  title: ameli · C2S
+  url: https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/complementaire-sante/complementaire-sante-solidaire
+- id: ameli-ame
+  title: ameli · AME
+  url: https://www.ameli.fr/assure/droits-demarches/situations-particulieres/situation-irreguliere-ame
+- id: caducee-2027-cuts
+  title: Caducée · déremboursements 2027
+  url: https://www.caducee.net/actualite-medicale/16954/deremboursements-en-2027-les-nouvelles-bornes-sont-fixees-les-taux-restent-a-decider.html
+- id: assemblee-question-18237
+  title: question écrite à l'Assemblée nationale n° 18237
+  url: https://questions.assemblee-nationale.fr/q17/17-18237QE.htm
+- id: sante-fr-mon-soutien-psy
+  title: sante.fr · Mon soutien psy
+  url: https://www.sante.fr/node/7240885
+- id: sante-fr-physio-direct-access
+  title: sante.fr · accès direct aux kinés
+  url: https://www.sante.fr/lacces-direct-aux-masseurs-kinesitherapeutes
